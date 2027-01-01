@@ -1,8 +1,12 @@
 # CHICO FUTURE
 
+**[一键下载全部目录（ZIP）](https://github.com/yl13680481528-ai/CHICO-FUTURE/archive/refs/heads/main.zip)**　·　**[下载大文件附件](https://github.com/yl13680481528-ai/CHICO-FUTURE/releases)**
+
+浏览和下载无需注册或登录 GitHub。ZIP 包含主分支的最新文件，发布版本中的大文件附件请单独下载。
+
 **[上传甲方资料](https://github.com/yl13680481528-ai/CHICO-FUTURE/upload/main/01-甲方资料)**　·　**[查看待审方案](https://github.com/yl13680481528-ai/CHICO-FUTURE/tree/main/02-方案审阅)**　·　**[上传修改意见](https://github.com/yl13680481528-ai/CHICO-FUTURE/upload/main/03-修改反馈)**　·　**[下载正式成果](https://github.com/yl13680481528-ai/CHICO-FUTURE/tree/main/04-正式交付)**
 
-首次使用请先接受 GitHub 邀请，并用受邀账号登录。所有操作都可以在浏览器完成。
+> **公开仓库**　任何人都能查看文件、历史版本和讨论内容。请勿上传保密图纸、客户隐私资料、密码或密钥。
 
 | 文件夹 | 放什么 | 快捷操作 |
 | :--- | :--- | :--- |
@@ -13,10 +17,10 @@
 
 ## 上传和下载
 
-- **上传文件**　点击上方的上传入口，拖入文件，核对名称后点击 **Commit changes**。网页每个文件最多 25 MiB，每次最多 100 个。
+- **上传文件**　请先登录 GitHub 并接受仓库所有者的协作邀请。获得写入权限后，点击上方的上传入口，拖入文件，核对名称后点击 **Commit changes**。网页每个文件最多 25 MiB，每次最多 100 个。
 - **下载一个文件**　打开文件夹，点击文件名，再点右上角的下载图标 **Download raw file**。
 - **[打包下载四个目录](https://github.com/yl13680481528-ai/CHICO-FUTURE/archive/refs/heads/main.zip)**　ZIP 包含当前版本的四个目录及说明文件。大文件附件需要单独下载。
-- **跟进意见**　在 [讨论记录](https://github.com/yl13680481528-ai/CHICO-FUTURE/issues) 中查看回复。提交意见时，请注明文件名、版本和页码，方便对照修改。
+- **跟进意见**　登录 GitHub 后可提交文字意见。在 [讨论记录](https://github.com/yl13680481528-ai/CHICO-FUTURE/issues) 中查看回复。提交意见时，请注明文件名、版本和页码，方便对照修改。
 
 ## 大文件交付
 
@@ -29,4 +33,4 @@
 
 建议用 `日期_内容_版本号.扩展名` 命名，例如 `20270101_平面方案_V02.pdf`。更新时请递增版本号，保留上版便于核对。
 
-本仓库的协作者能查看并修改全部目录。请仅提交本项目允许共享的文件，勿上传账号密码、密钥或其他客户资料。
+协作者可以修改全部目录。提交前请核对文件内容和目标文件夹，确保资料可以公开。

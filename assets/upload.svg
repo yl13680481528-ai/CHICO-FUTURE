@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 84" width="320" height="84" role="img" aria-label="上传文件">
+  <rect width="320" height="84" rx="15" fill="#2f4b78"/>
+  <g stroke="#ffffff" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M90 48V24m-12 12 12-12 12 12"/>
+    <path d="M72 48v8q0 4 4 4h28q4 0 4-4v-8"/>
+  </g>
+  <text x="130" y="53.5" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="31" font-weight="600" fill="#fff">上传文件</text>
+</svg>
